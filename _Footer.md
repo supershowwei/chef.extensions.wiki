@@ -1,1 +1,0 @@
-Chef.Extensions.Agility
