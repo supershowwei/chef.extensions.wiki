@@ -1,0 +1,1 @@
+Some extension methods of base type that do not need to be dependent on other packages.
