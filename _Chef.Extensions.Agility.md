@@ -1,1 +1,0 @@
-A collection of useful extension methods without reference other packages.
