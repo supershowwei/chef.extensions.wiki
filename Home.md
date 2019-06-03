@@ -1,1 +1,1 @@
-Welcome to the chef.extensions wiki!
+A collection of my useful extension methods.
